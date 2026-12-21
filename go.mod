@@ -4,7 +4,7 @@ go 1.27.3
 
 require (
 	github.com/google/go-querystring v1.2.0
-	github.com/mattn/go-runewidth v0.0.32
+	github.com/mattn/go-runewidth v0.0.33
 	github.com/spf13/cobra v1.10.2
 )
 
